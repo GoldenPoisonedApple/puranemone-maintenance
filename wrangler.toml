@@ -1,4 +1,4 @@
-name = "maintenance-page"
+name = "puranemone-maintenance"
 main = "src/index.ts"
 compatibility_date = "2026-12-08"
 
