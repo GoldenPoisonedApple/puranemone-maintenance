@@ -16,6 +16,7 @@ html, body {
 body {
   min-height: 100vh;
   display: grid;
+  grid-template-rows: 1fr auto;
   place-items: center;
   font-family: var(--font-serif);
   background: var(--color-bg);
@@ -55,6 +56,21 @@ p {
   margin: 8px 0;
   line-height: 2;
   font-size: .95rem;
+}
+
+.credit {
+  padding: 16px;
+  font-size: .75rem;
+  color: #666;
+}
+
+.credit a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.credit a:hover {
+  color: var(--color-accent);
 }
 
 @media (max-width: 480px) {
