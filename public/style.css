@@ -1,3 +1,13 @@
+:root {
+  --color-text: #1a1a1a;
+  --color-sub: #2f3a47;
+  --color-accent: #976e03;
+  --color-bg: #f1efea;
+  --color-surface: #fff;
+  --color-border: #ccc;
+  --font-serif: "Noto Serif JP", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "MS PMincho", serif;
+}
+
 html, body {
   margin: 0;
   min-height: 100%;
@@ -7,26 +17,56 @@ body {
   min-height: 100vh;
   display: grid;
   place-items: center;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #f6f7f9;
-  color: #111;
+  font-family: var(--font-serif);
+  background: var(--color-bg);
+  color: var(--color-text);
+  letter-spacing: .08em;
 }
 
 .card {
-  width: min(720px, calc(100vw - 32px));
-  padding: 40px;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  width: min(640px, calc(100vw - 32px));
+  box-sizing: border-box;
+  padding: 56px 40px;
+  background: var(--color-surface);
+  border-top: 3px solid var(--color-sub);
   text-align: center;
 }
 
+.emblem {
+  display: block;
+  margin: 0 auto 28px;
+}
+
 h1 {
-  margin: 0 0 16px;
-  font-size: 2rem;
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--color-sub);
+}
+
+.divider {
+  width: 48px;
+  height: 1px;
+  margin: 24px auto;
+  background: var(--color-accent);
 }
 
 p {
   margin: 8px 0;
-  line-height: 1.8;
+  line-height: 2;
+  font-size: .95rem;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    font-size: .875rem;
+  }
 }
